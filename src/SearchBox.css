@@ -1,0 +1,96 @@
+/* src/SearchBox.css */
+/* General styling for the search container */
+.search-container {
+    background: linear-gradient(135deg, #66a6ff 0%, #89f7fe 100%); /* Lighter, inverted gradient */
+    border-radius: 20px;
+    padding: 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Softer shadow */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle white border */
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease-in-out;
+}
+
+.search-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Header for the search box */
+.search-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+    gap: 12px;
+}
+
+.header-icon {
+    color: rgb(255, 0, 0);
+    font-size: 32px; /* Slightly larger icon */
+    text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+.search-title {
+    color: rgb(0, 139, 238);
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Form layout for search input and button */
+.search-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Styling for the search input field */
+.search-input .MuiOutlinedInput-root {
+    background: rgba(255, 255, 255, 0.95); /* Near-white background */
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.search-input .MuiOutlinedInput-root.Mui-focused {
+    box-shadow: 0 0 0 3px rgba(66, 165, 245, 0.3); /* Focus ring */
+}
+
+/* Clear icon within the text field */
+.clear-icon {
+    cursor: pointer;
+    color: #9e9e9e; /* Softer grey */
+    transition: color 0.2s ease;
+}
+
+.clear-icon:hover {
+    color: #42a5f5; /* Matches primary color on hover */
+}
+
+/* Search button styling */
+.search-button {
+    background: linear-gradient(45deg, #42a5f5 30%, #64b5f6 90%); /* Primary blue gradient */
+    box-shadow: 0 4px 16px rgba(66, 165, 245, 0.3);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    color: white; /* Ensure text is white */
+}
+
+.search-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(66, 165, 245, 0.4);
+    background: linear-gradient(45deg, #2196F3 30%, #42a5f5 90%); /* Slightly darker on hover */
+}
+
+.search-button:disabled {
+    background: rgba(255, 255, 255, 0.3);
+    color: rgba(255, 255, 255, 0.7);
+    transform: none;
+    box-shadow: none;
+}
+
+/* Error alert styling */
+.error-alert {
+    background: rgba(255, 205, 205, 0.95); /* Light red background for error */
+    color: #d32f2f; /* Darker red text */
+    border: 1px solid rgba(255, 100, 100, 0.5);
+}
